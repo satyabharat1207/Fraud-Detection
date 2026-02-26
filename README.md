@@ -2,10 +2,6 @@
 
 An end-to-end Machine Learning project that detects fraudulent credit card transactions in real-time.
 
-## 🚀 Live Demo
-- API: `http://your-ec2-ip:8000/docs`
-- Dashboard: `http://your-ec2-ip:8501`
-
 ## 🛠️ Tech Stack
 | Layer | Technology |
 |-------|-----------|
